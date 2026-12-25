@@ -31,7 +31,7 @@ body {
   line-height: 1.6;
   max-width: 65ch;
 }
-h1 { font-size: 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); }
 h2 { font-size: 1.5rem; }
 h3 { font-size: 1.25rem; }
 h1, h2, h3 { line-height: 1.2; }
@@ -87,4 +87,16 @@ footer { margin-top: 3rem; }
   border: 1px solid var(--accent);
   border-radius: 0.5rem;
   padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
