@@ -89,6 +89,32 @@ footer { margin-top: 3rem; }
   padding: 1rem;
 }
 
+a:hover { text-decoration-thickness: 3px; }
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--bg);
+  text-decoration: none;
+}
+
+.button:hover { filter: brightness(1.15); }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
 @media (max-width: 768px) {
   nav {
     flex-direction: column;
