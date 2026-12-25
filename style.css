@@ -88,3 +88,15 @@ footer { margin-top: 3rem; }
   border-radius: 0.5rem;
   padding: 1rem;
 }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
